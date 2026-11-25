@@ -19,8 +19,9 @@ const PVPOKE_URL = 'https://raw.githubusercontent.com/pvpoke/pvpoke/master/src/d
 // Forms that can never be pictured: battle-only forms nobody can keep in storage (Busted Mimikyu, Blade Aegislash,
 // Meteor Minior, Eternamax Eternatus).
 const NOT_IN_POKE_GENIE = new Set(['Mimikyu (Busted)', 'Aegislash (Blade)', 'Minior (Meteor)', 'Eternatus (Eternamax)']);
-// Species Poke Genie keeps as one Pokédex entry, so their forms are never "missing": Pikachu (hats), Burmy, Cherrim, Tatsugiri.
-const NO_FORMS = new Set([25, 412, 421, 978]);
+// Species Poke Genie keeps as one Pokédex entry, so their forms are never "missing": Pikachu (hats), Burmy, Cherrim,
+// Toxtricity (Amped/Low Key), Tatsugiri.
+const NO_FORMS = new Set([25, 412, 421, 849, 978]);
 // Local copy of the last downloaded backup. "node scripts/fetch-pokedex.mjs --cached" reuses it instead of
 // downloading again: Dropbox temporarily blocks the shared link after too many downloads.
 const CACHE_FILE = '.cache/pokegenie-backup.zip';
